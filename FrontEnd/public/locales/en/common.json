@@ -44,7 +44,17 @@
     "filter": "Filter",
     "home": "Home",
     "new": "Nuovo",
-    "ok": "Ok"
+    "ok": "Ok",
+    "amount": "Amount",
+    "date": "Date",
+    "income": "Income",
+    "expense": "Expense",
+    "transactions": "Transactions",
+    "totalIncome": "Total Income",
+    "totalExpense": "Total Expense",
+    "netBalance": "Net Balance",
+    "addTransaction": "Add Transaction",
+    "editTransaction": "Edit Transaction"
   },
   "login": {
     "btn": "Sign In",
