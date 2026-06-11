@@ -44,7 +44,17 @@
     "filter": "Filtra",
     "home": "Home",
     "new": "Nuovo",
-    "ok": "Ok"
+    "ok": "Ok",
+    "amount": "Importo",
+    "date": "Data",
+    "income": "Entrata",
+    "expense": "Uscita",
+    "transactions": "Transazioni",
+    "totalIncome": "Totale Entrate",
+    "totalExpense": "Totale Uscite",
+    "netBalance": "Saldo Netto",
+    "addTransaction": "Aggiungi Transazione",
+    "editTransaction": "Modifica Transazione"
   },
   "login": {
     "btn": "Accedi",
